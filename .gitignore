@@ -1,0 +1,82 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+*.ipynb~
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+*.rds
+*.rda
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+
+# Documents
+*.pdf
+*.docx
+*.pptx
+*.ppt
+
+# Figures / images
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.tif
+*.tiff
+
+# Model weights / intermediate results
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Logs
+logs/
+*.log
+
+# Generated folders / external databases
+workflow/
+temp_nichenet/
+CellNest_database/
+results/
+outputs/
+figures/
+plots/
+checkpoints/
